@@ -29,8 +29,8 @@ final int FILA=0;
 final int COLUMNA=1;
 int deltaFila= "s".equalsIgnoreCase(tecla)? 1 : ("w".equalsIgnoreCase(tecla))? -1 : 0;
 int deltaColumna="d".equalsIgnoreCase(tecla)? 1 : ("a".equalsIgnoreCase(tecla))? -1 : 0;
-int nuevaFila=pos[FILA]+deltaFila;
-int nuevaColumna=pos[COLUMNA]+deltaColumna;
+int nuevaFila=pos[]+deltaFila;
+int nuevaColumna=pos[]+deltaColumna;
 boolean limteMapa= (nuevaFila>=0 && nuevaFila<fila) && ( nuevaColumna>=0 && nuevaColumna<columna);
 if(limteMapa){
 
