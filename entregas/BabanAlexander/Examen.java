@@ -7,13 +7,12 @@ public class Examen {
        int [] pos={12,37};
        int fila = 20;
        int columna = 40;
-       int altoVista = 11;
-       int anchoVista = 11;
        do{
         System.out.println("Dime la tecla W/D/E/A");
         tecla=sc.nextLine();
         movimiento(fila, tecla, fila, columna);
         mundo(fila, fila, columna);
+        limpiarPantalla();
        }while(!"q".equalsIgnoreCase(tecla));
 
 
@@ -95,8 +94,7 @@ String[] mosaicos = { " . ", "~~~", "^Y^", "/^\\", "[#]", " = " };
 
 for(int f=0;f<fila;f++) {
     for(int c=0;c<columna;c++){
-
-
+pos[]=mundo;
 
 
     }
